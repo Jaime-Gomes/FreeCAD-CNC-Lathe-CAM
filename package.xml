@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>FreeCAD CNC Lathe CAM</name>
+  <description>Phase 1 machine and stock setup integration for FreeCAD CAM.</description>
+  <version>0.1.0</version>
+  <date>2026-12-30</date>
+  <maintainer>FreeCAD CNC Lathe CAM contributors</maintainer>
+  <license file="LICENSE">LGPL-2.1-or-later</license>
+  <content>
+    <workbench>
+      <name>CNC_Lathe_CAM</name>
+      <subdirectory>./</subdirectory>
+    </workbench>
+  </content>
+</package>
